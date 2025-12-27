@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Maryland Heat Pump Incentive Scan | MBRACE Intelligence</title>
+  <meta name="description" content="Independent scan of Maryland heat pump incentives. See what you may qualify for before rules tighten." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: Inter, system-ui, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      margin: 0;
+    }
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    h1 span { color: #22c55e; }
+    label { display:block; margin:16px 0 6px; }
+    input, select, button {
+      width:100%;
+      padding:14px;
+      border-radius:8px;
+      border:1px solid #334155;
+      background:#020617;
+      color:#f8fafc;
+    }
+    button {
+      margin-top:24px;
+      background:#22c55e;
+      color:#020617;
+      font-weight:600;
+      cursor:pointer;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>Most Maryland property owners leave <span>$15,000–$30,000+</span> unclaimed</h1>
+    <p>Independent incentive scan. No contractors. No sales calls.</p>
+
+    <form
+      name="mbrace-calculator"
+      method="POST"
+      data-netlify="true"
+      netlify-honeypot="bot-field"
+      action="/success.html"
+    >
+
+      <input type="hidden" name="form-name" value="mbrace-calculator">
+      <input type="hidden" name="submitted_at" id="submitted_at">
+      <input type="hidden" name="source" value="calc.mbraceinsight.com">
+
+      <p style="display:none">
+        <label>Don’t fill this out <input name="bot-field"></label>
+      </p>
+
+      <label>Street Address</label>
+      <input name="address_line1" required>
+
+      <label>City</label>
+      <input name="city" required>
+
+      <label>State</label>
+      <select name="state" required>
+        <option value="MD">Maryland</option>
+        <option value="DC">Washington, DC</option>
+        <option value="VA">Virginia</option>
+      </select>
+
+      <label>ZIP</label>
+      <input name="zip" maxlength="5" required>
+
+      <label>Building Type</label>
+      <select name="building_type" required>
+        <option value="single_family">Single Family</option>
+        <option value="small_multifamily">2–4 Unit</option>
+        <option value="large_multifamily">5+ Units</option>
+        <option value="nonprofit">Nonprofit</option>
+      </select>
+
+      <label>Electric Utility</label>
+      <select name="utility" required>
+        <option value="BGE">BGE</option>
+        <option value="Pepco">Pepco</option>
+        <option value="PotomacEdison">Potomac Edison</option>
+        <option value="SMECO">SMECO</option>
+        <option value="Unknown">Not Sure</option>
+      </select>
+
+      <label>Heating Fuel</label>
+      <select name="heating_fuel" required>
+        <option value="gas">Gas</option>
+        <option value="oil">Oil</option>
+        <option value="propane">Propane</option>
+        <option value="electric_resistance">Electric Resistance</option>
+        <option value="heat_pump">Existing Heat Pump</option>
+        <option value="unknown">Not Sure</option>
+      </select>
+
+      <label>System Age</label>
+      <select name="system_age" required>
+        <option value="<10">Under 10 years</option>
+        <option value="10-15">10–15</option>
+        <option value="15-20">15–20</option>
+        <option value="20+">20+</option>
+        <option value="unknown">Not Sure</option>
+      </select>
+
+      <label>Income Range</label>
+      <select name="income_band" required>
+        <option value="under_80_ami">Under 80% AMI</option>
+        <option value="80_150_ami">80–150% AMI</option>
+        <option value="over_150_ami">Over 150% AMI</option>
+        <option value="unknown">Prefer not to say</option>
+      </select>
+
+      <label>Email</label>
+      <input type="email" name="email" required>
+
+      <label>Phone</label>
+      <input type="tel" name="phone" required>
+
+      <label>Organization (if nonprofit)</label>
+      <input name="org_name">
+
+      <button type="submit">Get My Report</button>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById('submitted_at').value = new Date().toISOString();
+  </script>
+
+  <!-- ANALYTICS (ADD LATER) -->
+  <!--
+    Meta Pixel ID: 1407745377717332
+    GA4 Account: 377548534
+    Microsoft Clarity: add later
+  -->
+</body>
+</html>
